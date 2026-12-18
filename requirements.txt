@@ -1,0 +1,19 @@
+# Core data analysis
+numpy
+pandas
+
+# Visualisation
+matplotlib
+seaborn
+
+# Network analysis
+networkx
+python-louvain
+node2vec
+
+# Machine learning
+scikit-learn
+
+# Notebook environment
+jupyterlab
+ipython

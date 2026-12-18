@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data: GTFS feeds can be large and have third-party licence terms
+data/gtfs_feeds/
+*.zip
+
+# Temporary and operating-system files
+.DS_Store
+Thumbs.db
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset - do not upload
+data/
+data/**
+*.zip
+
+# Temporary files
+.DS_Store
+Thumbs.db
